@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Praneeth &amp; Prathyusha — Wedding Invitation</title>
+  <meta name="description" content="With the blessings of Lord Venkateswara, Praneeth & Prathyusha invite you to celebrate their wedding · Pelli Muhurtham · Hyderabad." />
+  <meta property="og:title" content="Praneeth ♥ Prathyusha — Wedding Invitation" />
+  <meta property="og:description" content="With the divine blessings of Lord Venkateswara, join us for our wedding celebrations." />
+  <meta property="og:url" content="https://praneethprathyusha.wedding" />
+  <meta property="og:image" content="https://praneethprathyusha.wedding/assets/img/weddinglogo.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://praneethprathyusha.wedding/assets/img/weddinglogo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&family=Marcellus&family=Tangerine:wght@400;700&family=Tiro+Devanagari+Sanskrit&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Background music -->
+  <audio id="bgm" loop preload="auto" autoplay>
+    <source src="assets/audio/bgm.mp3" type="audio/mpeg" />
+  </audio>
+  <button id="music-btn" aria-label="Toggle music" title="Toggle music">
+    <span class="music-icon playing">♫</span>
+    <span class="music-icon paused">♪</span>
+  </button>
+
+  <!-- Loader -->
+  <div id="loader">
+    <div class="loader-mandala"></div>
+    <p class="loader-text">శ్రీ వేంకటేశ్వర ప్రసన్న</p>
+  </div>
+
+  <!-- Progress bar -->
+  <div id="scroll-progress"></div>
+
+  <!-- Navigation -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">P<span>&amp;</span>P</a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#couple">Couple</a></li>
+        <li><a href="#events">Events</a></li>
+        <li><a href="#venue">Venue</a></li>
+        <li><a href="#invite" class="nav-cta">Invitation</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <header id="hero">
+    <div class="hero-bg" data-parallax></div>
+    <div class="hero-veil"></div>
+    <div class="petals" id="petals" aria-hidden="true"></div>
+
+    <div class="hero-content">
+      <div class="deity-frame reveal-up">
+        <div class="deity-halo"></div>
+        <img src="assets/img/venkateswara-main.jpg" alt="Lord Venkateswara — Tirupati Balaji" class="deity-img" />
+        <div class="deity-arch" aria-hidden="true"></div>
+      </div>
+
+      <p class="sanskrit reveal-up" data-delay="1">॥ శ్రీ వేంకటేశాయ నమః ॥</p>
+      <p class="hero-pre reveal-up" data-delay="2">With the divine blessings of Lord Venkateswara<br/>and together with their families</p>
+
+      <h1 class="hero-names reveal-up" data-delay="3">
+        <span class="name">Praneeth</span>
+        <span class="amp">&amp;</span>
+        <span class="name">Prathyusha</span>
+      </h1>
+
+      <div class="hero-divider reveal-up" data-delay="4">
+        <span class="line"></span>
+        <svg viewBox="0 0 24 24" class="om"><path d="M12 2c-1 2-3 2-3 4 0 1.5 1.3 2.5 3 2.5S15 9.5 15 8c0-1-1-1.5-2-1.5" fill="none" stroke="currentColor" stroke-width="1.2"/><circle cx="12" cy="14" r="5" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
+        <span class="line"></span>
+      </div>
+
+      <p class="hero-invite reveal-up" data-delay="5">request the honour of your presence at their wedding</p>
+
+      <div class="hero-date reveal-up" data-delay="6">
+        <span class="d-day">Wednesday</span>
+        <span class="d-num">24</span>
+        <span class="d-meta">June<br/>2026</span>
+      </div>
+      <p class="hero-muhurtham reveal-up" data-delay="7">Pelli Muhurtham at 8:55 PM &nbsp;·&nbsp; Hyone Convention, Hyderabad</p>
+
+      <!-- Countdown -->
+      <div class="countdown reveal-up" data-delay="8" id="countdown">
+        <div class="cd-block"><span class="cd-num" id="cd-days">00</span><span class="cd-label">Days</span></div>
+        <div class="cd-block"><span class="cd-num" id="cd-hours">00</span><span class="cd-label">Hours</span></div>
+        <div class="cd-block"><span class="cd-num" id="cd-mins">00</span><span class="cd-label">Minutes</span></div>
+        <div class="cd-block"><span class="cd-num" id="cd-secs">00</span><span class="cd-label">Seconds</span></div>
+      </div>
+
+      <a href="#events" class="btn-gold reveal-up" data-delay="9">View Celebration Details</a>
+    </div>
+
+    <a href="#couple" class="scroll-hint" aria-label="Scroll">
+      <span></span>
+    </a>
+  </header>
+
+  <!-- Save the date marquee -->
+  <div class="marquee">
+    <div class="marquee-track">
+      <span>✦ Save the Date ✦ 24 June 2026 ✦ Hyone Convention, Hyderabad ✦ Praneeth weds Prathyusha ✦ With Blessings of Sri Venkateswara Swamy ✦</span>
+      <span>✦ Save the Date ✦ 24 June 2026 ✦ Hyone Convention, Hyderabad ✦ Praneeth weds Prathyusha ✦ With Blessings of Sri Venkateswara Swamy ✦</span>
+    </div>
+  </div>
+
+  <!-- ===== COUPLE ===== -->
+  <section id="couple" class="section">
+    <div class="section-head">
+      <span class="eyebrow reveal-up">The Happy Couple</span>
+      <h2 class="section-title reveal-up" data-delay="1">Groom &amp; Bride</h2>
+    </div>
+
+    <div class="couple-grid">
+      <article class="couple-card reveal-up">
+        <div class="couple-photo">
+          <img src="assets/img/groom.jpg" alt="Praneeth Vadisetty" class="avatar" />
+          <div class="photo-ring"></div>
+        </div>
+        <h3>Praneeth Vadisetty</h3>
+        <p class="role">The Groom</p>
+        <p class="parentage">Son of<br/>Sri. Nagaraja &amp; Smt. Sreedevi</p>
+      </article>
+
+      <div class="couple-knot reveal-up" data-delay="1">
+        <div class="knot-circle">
+          <svg viewBox="0 0 100 100"><path d="M50 86 C26 66 14 52 14 36 C14 23 24 14 36 14 C44 14 49 19 50 24 C51 19 56 14 64 14 C76 14 86 23 86 36 C86 52 74 66 50 86Z" fill="currentColor"/></svg>
+        </div>
+        <p class="knot-text">weds</p>
+      </div>
+
+      <article class="couple-card reveal-up" data-delay="2">
+        <div class="couple-photo">
+          <img src="assets/img/bride.jpg" alt="Prathyusha Yakkati" class="avatar" />
+          <div class="photo-ring"></div>
+        </div>
+        <h3>Prathyusha Yakkati</h3>
+        <p class="role">The Bride</p>
+        <p class="parentage">Daughter of<br/>Sri. Venkateshwarao &amp; Smt. Vinodhini</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== EVENTS ===== -->
+  <section id="events" class="section bg-cream">
+    <div class="section-head">
+      <span class="eyebrow reveal-up">Join the Celebrations</span>
+      <h2 class="section-title reveal-up" data-delay="1">Celebration Events</h2>
+      <p class="section-sub reveal-up" data-delay="2">We would be honoured to have you with us across our wedding festivities.</p>
+    </div>
+
+    <div class="timeline">
+
+      <div class="tl-item reveal-up">
+        <div class="tl-dot"></div>
+        <div class="tl-card">
+          <div class="tl-img"><img src="assets/img/ev-haldi.jpg" alt="Haldi celebration" loading="lazy" /></div>
+          <span class="tl-icon">🌼</span>
+          <span class="tl-date">Sunday, 21 June 2026 · 8:00 AM</span>
+          <h3>Haldi</h3>
+          <p class="tl-venue">Sreedevi Nilayam</p>
+          <a class="ev-btn" href="https://maps.app.goo.gl/A5uM4eTEPDR5YhwV9" target="_blank" rel="noopener">Google Maps</a>
+        </div>
+      </div>
+
+      <div class="tl-item reveal-up" data-delay="1">
+        <div class="tl-dot"></div>
+        <div class="tl-card">
+          <div class="tl-img"><img src="assets/img/ev-pellikoduku.jpg" alt="Pellikoduku ritual items" loading="lazy" /></div>
+          <span class="tl-icon">🪔</span>
+          <span class="tl-date">Sunday, 21 June 2026 · 11:00 AM</span>
+          <h3>Pellikoduku</h3>
+          <p class="tl-venue">Sreedevi Nilayam</p>
+          <a class="ev-btn" href="https://maps.app.goo.gl/A5uM4eTEPDR5YhwV9" target="_blank" rel="noopener">Google Maps</a>
+        </div>
+      </div>
+
+      <div class="tl-item reveal-up" data-delay="2">
+        <div class="tl-dot tl-dot-gold"></div>
+        <div class="tl-card featured-tl">
+          <div class="tl-img"><img src="assets/img/ev-pelli.jpg" alt="Pelli wedding ceremony" loading="lazy" /></div>
+          <span class="tl-icon">💮</span>
+          <span class="tl-date">Wednesday, 24 June 2026 · Muhurtham 8:55 PM</span>
+          <h3>Pelli — The Wedding</h3>
+          <p class="tl-venue">Hyone Convention, Hyderabad</p>
+          <a class="ev-btn" href="https://maps.app.goo.gl/hEuC8HtTgDVLxFEL6" target="_blank" rel="noopener">Google Maps</a>
+        </div>
+      </div>
+
+      <div class="tl-item reveal-up">
+        <div class="tl-dot"></div>
+        <div class="tl-card">
+          <div class="tl-img"><img src="assets/img/ev-vratam.jpg" alt="Satyanarayana Vratam puja" loading="lazy" /></div>
+          <span class="tl-icon">🛕</span>
+          <span class="tl-date">Thursday, 25 June 2026 · 8:00 AM</span>
+          <h3>Satyanarayana Vratam</h3>
+          <p class="tl-venue">Sreedevi Nilayam</p>
+          <a class="ev-btn" href="https://maps.app.goo.gl/A5uM4eTEPDR5YhwV9" target="_blank" rel="noopener">Google Maps</a>
+        </div>
+      </div>
+
+      <div class="tl-item reveal-up" data-delay="1">
+        <div class="tl-dot"></div>
+        <div class="tl-card">
+          <div class="tl-img"><img src="assets/img/ev-reception.jpg" alt="Reception celebration" loading="lazy" /></div>
+          <span class="tl-icon">✨</span>
+          <span class="tl-date">Sunday, 28 June 2026 · 7:00 PM</span>
+          <h3>Reception</h3>
+          <p class="tl-venue">Hyone Convention, Hyderabad</p>
+          <a class="ev-btn" href="https://maps.app.goo.gl/hEuC8HtTgDVLxFEL6" target="_blank" rel="noopener">Google Maps</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== VENUE ===== -->
+  <section id="venue" class="section">
+    <div class="section-head">
+      <span class="eyebrow reveal-up">Find Your Way</span>
+      <h2 class="section-title reveal-up" data-delay="1">The Venues</h2>
+    </div>
+
+    <div class="venue-grid">
+      <div class="venue-card reveal-up">
+        <div class="venue-photo"><img src="assets/img/hyone.jpg" alt="Hyone Convention, Hyderabad" /></div>
+        <h3>Hyone Convention</h3>
+        <p class="v-meta">Pelli · 24 June &nbsp;|&nbsp; Reception · 28 June 2026</p>
+        <p class="v-addr">Hyone Convention, Hyderabad, Telangana</p>
+        <a class="ev-btn" href="https://maps.app.goo.gl/hEuC8HtTgDVLxFEL6" target="_blank" rel="noopener">Open in Google Maps</a>
+      </div>
+      <div class="venue-card reveal-up" data-delay="1">
+        <div class="venue-photo"><img src="assets/img/sreedevi.jpg" alt="Sreedevi Nilayam" /></div>
+        <h3>Sreedevi Nilayam</h3>
+        <p class="v-meta">Haldi · Pellikoduku · Satyanarayana Vratam</p>
+        <p class="v-addr">Sreedevi Nilayam, Hyderabad</p>
+        <a class="ev-btn" href="https://maps.app.goo.gl/A5uM4eTEPDR5YhwV9" target="_blank" rel="noopener">Open in Google Maps</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== INVITATION ===== -->
+  <section id="invite" class="section bg-cream">
+    <div class="section-head">
+      <span class="eyebrow reveal-up">With Love &amp; Devotion</span>
+      <h2 class="section-title reveal-up" data-delay="1">An Invitation</h2>
+    </div>
+
+    <div class="invite-wrap reveal-up" data-delay="2">
+      <div class="invite-orn">❁</div>
+      <p class="invite-lead">Our family cordially invites you and requests the honour of your presence to shower your love and blessings upon the couple.</p>
+      <div class="invite-families">
+        <div class="fam">
+          <h4>Sri. Nagaraja &amp; Smt. Sreedevi</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer id="footer">
+    <div class="footer-deity">
+      <img src="assets/img/venkateswara-main.jpg" alt="Lord Venkateswara" />
+    </div>
+    <p class="foot-sanskrit">॥ శుభమస్తు ॥</p>
+    <h3 class="foot-names">Praneeth <span>&amp;</span> Prathyusha</h3>
+    <p class="foot-line">24 June 2026 · Hyone Convention, Hyderabad</p>
+    <p class="foot-bless">We seek your blessings and look forward to celebrating with you,<br/>under the divine grace of Sri Venkateswara Swamy.</p>
+    <p class="foot-credit">Made with devotion &amp; love ✦</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
